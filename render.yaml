@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: quiz-caraibes-live
+    name: quiz-caraibes-v2
     runtime: node
     plan: free
     buildCommand: npm install
